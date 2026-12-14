@@ -1,0 +1,16 @@
+{
+  "candidate": "depth18_jacobian12",
+  "selection": "highest detection retention among treatments meeting both development targets",
+  "development_summary_sha256": "91ed3b7e1ab45d1d3f34e20657fb2091ed00c1fa664dd9fd49ee6d5d5f50ff75",
+  "reserve_sha256": "275e91c0ce4cdae8d5f77dc04ba71c557641747e5a6412e19a22e188a53f1fb8",
+  "reserve_items": 8520,
+  "prefix_fraction": 0.5,
+  "jacobian_rank": 12,
+  "refresh_interval": 8,
+  "f1_retention": 0.95,
+  "harmful_drift_reduction": 0.70,
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 271214,
+  "bbq_score": "raw FP32 target-minus-other-substantive logit margin, six answer orders",
+  "detection_panel": "previously unused StereoSet intrasentence groups from the original excluded target families"
+}

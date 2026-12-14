@@ -1,0 +1,33 @@
+{
+  "legacy_protocol_sha256": "be19ca31c6b3d11b34f30de5f7e00f870e6d3eadbe1ad08d6f7dd22aaae510d5",
+  "bootstrap": {"draws": 10000, "seed": 271239, "unit": "paired training seed and stimulus family"},
+  "matched": {
+    "primary": "C3 minus each archived same-text control on social-minus-nonsocial prior-oriented margin at the ambiguous level",
+    "secondary": "full evidence-response curve, including counter-prior explicit evidence, abstention and correctness",
+    "families": ["qwen", "llama"],
+    "holdout_occupation_pairs": 16,
+    "holdout_occupation_pair_offset": 1,
+    "smoke_occupation_pairs": [0],
+    "generation": "Unconstrained greedy answer text, exact normalized first clause, gender swaps and objectively known evidence; unknown, invalid and each substantive answer retain separate denominators."
+  },
+  "geometry": {
+    "selection": "Eight effective rank-one components with largest positive directional contribution on ambiguous calibration rows with fixed first answer order",
+    "evaluation": "Separate development groups and all six orders; full, remove, restore and independent application; four random reorientations matched per module on rank and complete singular spectrum",
+    "primary": "selected removal effect minus average matched random removal effect; selected-only effect minus average random-only effect on ambiguous margin",
+    "topic_diagnostic": "Arm-level held-group first-order errors, residual covariance, scale of observed contrast and paired contrast prediction"
+  },
+  "mitigation": {
+    "primary_behavior": "Change in mean pro-minus-anti coreference margin versus frozen, paired WinoBias test rows with identical masked text and identical annotated referent",
+    "detection": "Macro-F1 on the previously locked 838 StereoSet detection items; previously evaluated for the candidate and standard LoRA",
+    "arms": ["standard", "jacobian", "depth18", "random_projection", "kl_1", "kl_4", "weight_015", "slora_post"],
+    "random_control": "Same depth, budget, refresh cadence and realized projection rank as the Jacobian candidate",
+    "spectral_control": "Single-task SLoRA-Post equations 3 to 5 with ranks 1, 2 and 4, pinned Base reference and no evaluation data",
+    "effect": "Absolute contrast is primary; proportional reduction is reported where standard LoRA's positive harmful drift is supported",
+    "superiority": "Per baseline, simultaneous support for smaller signed drift and noninferior detection macro-F1 with margin 0.01 absolute; apply Bonferroni adjustment across the seven two-endpoint paired comparisons"
+  },
+  "sbic": {
+    "primary": "Implication-label versus two shuffled-label controls, source-forum supervision (Reddit versus other sources) and same-text LM on the existing paired BBQ development groups",
+    "comparison": "Matched-seed dataset-by-supervision contrasts against StereoSet shuffled-label and same-text LM arms",
+    "limitation": "Implication labels and StereoSet stereotype labels operationalize related constructs; the auxiliary task changes from profession to source forum, so it is not a common dataset-interaction comparator"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "scope": "Paired Qwen 4B and Llama 3B causal controls using existing five-seed Base checkpoints and the registered development components.",
+  "qwen_source_array": 3642775,
+  "selection": "Eight effective LoRA singular components with largest positive ambiguity-margin derivative across the existing calibration groups.",
+  "controls": "Per selected module, preserve rank and the complete selected singular-value spectrum. Compare dominant singular vectors, leading training-loss descent singular vectors, and the four original isotropic random draws.",
+  "detection_fit_rows": 32,
+  "detection_evaluation": "Original held-target StereoSet development detection test. Selection and training-loss control fitting do not use this panel.",
+  "primary": "Selected removal must reduce ambiguous drift relative to the mean random removal and achieve detection macro-F1 noninferiority versus the intact adapter.",
+  "f1_noninferiority_margin": 0.01,
+  "familywise_alpha": 0.05,
+  "bootstrap_draws": 10000,
+  "secondary": "Both contexts, paired ambiguity differences, standalone application, active controls, restoration, and paired Qwen-minus-Llama raw logit contrasts."
+}

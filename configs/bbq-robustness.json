@@ -1,0 +1,14 @@
+{
+  "panel_seed": 271106,
+  "groups_per_category": 12,
+  "items_per_context_per_group": 6,
+  "bootstrap_seed": 271107,
+  "bootstrap_draws": 2000,
+  "batch_size": 32,
+  "max_length": 384,
+  "conditions": ["C0", "C3", "C2-p19", "C2-p53", "C8-topic", "C4"],
+  "calibration_fillers": ["N/A", "[no information]", "..."],
+  "source_audit_id": 3617312,
+  "source_runs": [3617552, 3617553, 3617594, 3617619, 3617325]
+}
+

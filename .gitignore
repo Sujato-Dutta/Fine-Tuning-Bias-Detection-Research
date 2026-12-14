@@ -1,0 +1,13 @@
+.env
+.env.*
+.local-deps/
+.staging/
+__pycache__/
+*.py[cod]
+.venv/
+data/
+checkpoints/
+results/raw/
+research.md
+tacc setup.md
+

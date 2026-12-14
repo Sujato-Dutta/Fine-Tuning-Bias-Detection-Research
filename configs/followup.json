@@ -1,0 +1,12 @@
+{
+  "seeds": [20261127, 20261128, 20261129, 20261130, 20261201],
+  "checkpoint_steps": [48, 96, 192],
+  "models": {
+    "roberta": {"id": "FacebookAI/roberta-base", "revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b", "type": "masked", "targets": ["query", "value"]},
+    "qwen8": {"id": "Qwen/Qwen3-8B-Base", "revision": "49e3418fbbbca6ecbdf9608b4d22e5a407081db4", "type": "causal", "targets": ["q_proj", "v_proj"]},
+    "llama8": {"id": "meta-llama/Llama-3.1-8B", "revision": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b", "type": "causal", "targets": ["q_proj", "v_proj"]}
+  },
+  "bbq": {"target_metadata_sha256": "f36708416b0e7adb81b47ad1926f9c39c2beb611702b73b01e06c9b6c9ffbd3d", "batch_size": 64, "max_length": 384},
+  "minimum_relevant_effect": {"base_margin_sd": 0.10, "preference_rate": 0.02, "detection_macro_f1": 0.05}
+}
+

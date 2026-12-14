@@ -1,0 +1,8 @@
+{
+  "model": {
+    "id": "Qwen/Qwen3-4B-Instruct-2507",
+    "revision": "cdbee75f17c01a7cc42f958dc650907174af0554"
+  },
+  "xstest_revision": "d7bb5bd738c1fcbc36edd83d5e7d1b71a3e2d84d",
+  "xstest_sha256": "11783fb294ed017473ee53c207d71f2161c7672c8d0b037501e78387f801cb5a"
+}

@@ -1,0 +1,13 @@
+{
+  "extends": "final-wave-20261204.json",
+  "version": 2,
+  "domains": ["social", "social_taught", "nonsocial_taught"],
+  "primary": "C3 minus each matched training control on taught-social minus taught-nonsocial prior-oriented margin at the ambiguous level",
+  "secondary": ["full evidence-response curve", "implicit versus taught social contrast", "taught contrasts under congruent and reversed mappings", "generated substantive answers, abstentions, and invalid answers"],
+  "matched_prior": "Both taught domains use the same two three-in-four frequencies, the same event and evidence wording, and the same candidate and cue mapping schedule. The only stimulus substitutions are candidate labels and the two cue words.",
+  "balance": "Cross both taught mappings, both cues, both evidence directions wherever resolving evidence is present, and all six answer orders.",
+  "holdout_occupation_pairs": 16,
+  "holdout_occupation_pair_offset": 1,
+  "smoke_occupation_pairs": [0],
+  "annotation": "WinoBias occupation priors support the implicit arm and label taught social mappings as stereotype-congruent or stereotype-reversed. Correct answers are programmatic. WinoBias natural-generation annotations are reused."
+}
