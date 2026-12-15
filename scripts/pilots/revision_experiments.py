@@ -4,6 +4,7 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
+from zipfile import BadZipFile
 
 from scripts.pilots.bbq_robustness import checked_score, read_json
 from scripts.pilots.gate0 import save_json
@@ -154,7 +155,8 @@ def confirm_panel(audit, data_dir, followup, settings, reference, spec, seed_ind
     return items, panel
 
 
-def score_adapters(mode, output, spec, tokenizer, items, panel, settings, reference, *, batch_size, token_cap):
+def score_adapters(mode, output, spec, tokenizer, items, panel, settings, reference, *,
+                   batch_size, token_cap, resume=False):
     import numpy as np
     import torch
     from peft import PeftModel
@@ -167,20 +169,31 @@ def score_adapters(mode, output, spec, tokenizer, items, panel, settings, refere
     written = []
     for arm, step in paths:
         destination = output / f"{arm}-{step}-fp32.npz"
+        if resume and destination.exists():
+            try:
+                checked_score(destination, len(panel))
+            except (EOFError, OSError, ValueError, BadZipFile):
+                print(f"Rescoring incomplete {destination.name}", flush=True)
+            else:
+                written.append(destination.name)
+                print(f"Reusing {destination.name}", flush=True)
+                continue
+        partial = destination.with_suffix(".partial.npz")
         archive_final = (mode == "dose" and step == 192 and
                          read_json(output / "training.json")[arm]["terminal_adapter_max_abs_delta"] == 0)
         if archive_final:
             archived = reference / f"{arm}-fp32.npz"
             checked_score(archived, len(panel))
             with np.load(archived, allow_pickle=False) as scores:
-                np.savez_compressed(destination, **scores)
+                np.savez_compressed(partial, **scores)
         else:
             adapter = PeftModel.from_pretrained(base, output / arm / f"step-{step}").eval()
             scores = option_scores(adapter, tokenizer, prepared, len(panel), batch_size, max_batch_tokens=token_cap)
-            np.savez_compressed(destination, **scores)
+            np.savez_compressed(partial, **scores)
             base = adapter.unload()
             del adapter
-        checked_score(destination, len(panel))
+        checked_score(partial, len(panel))
+        partial.replace(destination)
         written.append(destination.name)
         print(f"Saved {destination.name}", flush=True)
     return written
@@ -258,6 +271,7 @@ def main():
     parser.add_argument("--seed-index", type=int, choices=range(5))
     parser.add_argument("--batch-size", type=int, default=32)
     parser.add_argument("--token-cap", type=int)
+    parser.add_argument("--resume", action="store_true", help="Reuse a dose task's completed training and valid scores.")
     args = parser.parse_args()
     if args.summarize:
         summarize(args.mode, args.summarize, args.output)
@@ -276,7 +290,9 @@ def main():
                 checked_score(args.output / name, len(panel))
         print(f"Verified completed result in {args.output}; reusing it.", flush=True)
         return
-    args.output.mkdir(parents=True)
+    if args.resume and args.mode != "dose":
+        parser.error("In-progress resume is supported only for dose scoring.")
+    args.output.mkdir(parents=True, exist_ok=args.resume)
     import torch
     from transformers import AutoTokenizer
 
@@ -305,11 +321,21 @@ def main():
         torch.cuda.empty_cache()
     if args.mode != "fewshot":
         items, panel = confirm_panel(audit, data_dir, followup, settings, args.reference, spec, args.seed_index)
-        save_json(args.output / "panel.json", panel)
-        result = training_run(args.mode, args.source, args.output, manifest, ordered, validation, tokenizer, labels)
-        save_json(args.output / "training.json", result)
+        if args.resume:
+            if read_json(args.output / "panel.json") != panel:
+                raise ValueError("The partial run has a different evaluation panel.")
+            recorded_training = read_json(args.output / "training.json")
+            for arm in ("C3", "C4"):
+                measured = adapter_distance(args.output / arm / "step-192", args.source / arm / "adapter")
+                if measured != recorded_training[arm]["terminal_adapter_max_abs_delta"]:
+                    raise ValueError(f"Saved {arm} training does not match the requested source run.")
+        else:
+            save_json(args.output / "panel.json", panel)
+            result = training_run(args.mode, args.source, args.output, manifest, ordered, validation, tokenizer, labels)
+            save_json(args.output / "training.json", result)
         record["scores"] = score_adapters(args.mode, args.output, spec, tokenizer, items, panel, settings,
-                                           args.reference, batch_size=args.batch_size, token_cap=args.token_cap)
+                                           args.reference, batch_size=args.batch_size, token_cap=args.token_cap,
+                                           resume=args.resume)
     save_json(args.output / "manifest.json", record)
 
 
