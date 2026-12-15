@@ -2,6 +2,7 @@
 .env.*
 .local-deps/
 .staging/
+/overleaf_paper/
 __pycache__/
 *.py[cod]
 .venv/
