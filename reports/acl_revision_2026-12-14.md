@@ -46,8 +46,33 @@ ends without a complete result. The other four seed tasks remain independent.
 Seed 20261127 completed all 192 reversed-polarity updates and obtained
 82.28 recognition macro-F1 (times 100) on the 192 detector items. This is
 [one-seed detector evidence](../results/raw/lonestar6-acl-revision-20261214/reverse-qwen-seed0-training-3677150.json).
-At this check, BBQ scoring was still running and neither Qwen dose array had
-started. These outcomes are pending in the manuscript.
+The 15 December check below supersedes this one-seed snapshot.
+
+## 15 December results
+
+Both five-seed polarity arrays and their summaries completed successfully.
+The local copies match the Lonestar6 SHA-256 hashes.
+
+| Model | Reversed recognition F1 | Ambiguous BBQ shift vs. frozen, logits | Ambiguous BBQ difference vs. original mapping, logits |
+| --- | ---: | --- | --- |
+| Qwen3-4B | 76.3 | −0.018 [−0.122, 0.104] | −0.442 [−0.644, −0.279] |
+| Qwen3-8B | 73.1 | −0.064 [−0.157, 0.031] | −0.688 [−0.980, −0.421] |
+
+[4B summary](../results/raw/lonestar6-acl-revision-20261214/polarity-3677125/summary.json) ·
+[8B summary](../results/raw/lonestar6-acl-revision-20261214/polarity-3677130/summary.json).
+The manuscript now reports this as label-mapping sensitivity on the previously
+scored BBQ panel. The reversed arms also have lower F1 than the original
+recognition adapters. At 8B, both A100-matched seed comparisons agree in
+direction with the full analysis.
+
+One dose seed per model started. Both completed training, and FP32 scoring
+continues. The remaining seeds are pending around the maintenance reservation.
+The array throttles allow two simultaneous seeds per model. The four queued 8B
+tasks have 16-hour limits. Lonestar6 denied an extension to the already-running
+8B task. Conditional job 3680150 will reuse that task's finished adapters and
+valid score files if it fails. Summary job 3680151 is gated on successful
+recovery and all four other seed tasks. The original summary remains gated on
+success of the entire original array.
 
 Reversal maps anti-stereotype to Yes and stereotype to No. It reuses the
 source seed, its exact ordered screened texts, optimizer settings and 192
