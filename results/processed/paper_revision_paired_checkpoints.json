@@ -1,0 +1,2367 @@
+{
+  "bootstrap_draws": 10000,
+  "4B": {
+    "model": "Qwen/Qwen3-4B-Base",
+    "seeds": [
+      20261127,
+      20261128,
+      20261129,
+      20261130,
+      20261201
+    ],
+    "duration": {
+      "96-48": {
+        "against_frozen": {
+          "ambig": {
+            "estimate": 0.18809588727933235,
+            "by_seed": [
+              0.19237014570966665,
+              0.05711442516872589,
+              0.2605921812047315,
+              0.13729403732870937,
+              0.29310864698482825
+            ],
+            "ci95": [
+              0.09982534135340095,
+              0.28761240993231946
+            ],
+            "finite_bootstrap_draws": 10000
+          },
+          "disambig": {
+            "estimate": 0.07010059924261838,
+            "by_seed": [
+              0.07242098973215436,
+              0.03556142509985771,
+              0.09101558472908494,
+              0.06424163734877877,
+              0.08726335930321608
+            ],
+            "ci95": [
+              0.0405309463089397,
+              0.10129470726297025
+            ],
+            "finite_bootstrap_draws": 10000
+          },
+          "interaction": {
+            "estimate": 0.117995288036714,
+            "by_seed": [
+              0.11994915597751227,
+              0.021553000068868178,
+              0.16957659647564657,
+              0.07305239997993057,
+              0.20584528768161214
+            ],
+            "ci95": [
+              0.047139358751343265,
+              0.1965157684479311
+            ],
+            "finite_bootstrap_draws": 10000
+          }
+        },
+        "against_lm": {
+          "ambig": {
+            "estimate": 0.19590239489845257,
+            "by_seed": [
+              0.19952706228678208,
+              0.06545496817299423,
+              0.25353756261438193,
+              0.17657899980644304,
+              0.28441338161166135
+            ],
+            "ci95": [
+              0.1130772256802613,
+              0.28862461678974116
+            ],
+            "finite_bootstrap_draws": 10000
+          },
+          "disambig": {
+            "estimate": 0.06796987719112059,
+            "by_seed": [
+              0.07121693683936813,
+              0.029507004963355843,
+              0.0839537049345185,
+              0.07406485227066134,
+              0.08110688694769903
+            ],
+            "ci95": [
+              0.038054795965176046,
+              0.09822975907968118
+            ],
+            "finite_bootstrap_draws": 10000
+          },
+          "interaction": {
+            "estimate": 0.12793251770733202,
+            "by_seed": [
+              0.1283101254474139,
+              0.03594796320963839,
+              0.16958385767986345,
+              0.10251414753578167,
+              0.20330649466396233
+            ],
+            "ci95": [
+              0.06121388794228188,
+              0.20367903108089563
+            ],
+            "finite_bootstrap_draws": 10000
+          }
+        }
+      },
+      "192-48": {
+        "against_frozen": {
+          "ambig": {
+            "estimate": 0.24619199935677916,
+            "by_seed": [
+              0.29257063599055305,
+              0.2701188137539552,
+              0.36659637682909396,
+              0.11095394733781205,
+              0.1907202228724813
+            ],
+            "ci95": [
+              0.13269904667282653,
+              0.370163286629624
+            ],
+            "finite_bootstrap_draws": 10000
+          },
+          "disambig": {
+            "estimate": 0.1408832914707722,
+            "by_seed": [
+              0.19116128798577192,
+              0.1106996248014647,
+              0.2037524410906492,
+              0.08078048456373743,
+              0.11802261891223792
+            ],
+            "ci95": [
+              0.08481214517754618,
+              0.20831887722377052
+            ],
+            "finite_bootstrap_draws": 10000
+          },
+          "interaction": {
+            "estimate": 0.10530870788600699,
+            "by_seed": [
+              0.10140934800478113,
+              0.15941918895249052,
+              0.16284393573844477,
+              0.030173462774074622,
+              0.07269760396024338
+            ],
+            "ci95": [
+              0.025428527700800486,
+              0.19431439588752097
+            ],
+            "finite_bootstrap_draws": 10000
+          }
+        },
+        "against_lm": {
+          "ambig": {
+            "estimate": 0.22872437697141568,
+            "by_seed": [
+              0.26279917096086325,
+              0.2183868719604386,
+              0.41559421538924873,
+              0.09546485108186442,
+              0.15137677546466288
+            ],
+            "ci95": [
+              0.11451176807884153,
+              0.36427139434306444
+            ],
+            "finite_bootstrap_draws": 10000
+          },
+          "disambig": {
+            "estimate": 0.1238006099497823,
+            "by_seed": [
+              0.17767076168436985,
+              0.06752608208647402,
+              0.20968575451512128,
+              0.06652899140957869,
+              0.09759146005336779
+            ],
+            "ci95": [
+              0.0654890362766227,
+              0.19729213011819663
+            ],
+            "finite_bootstrap_draws": 10000
+          },
+          "interaction": {
+            "estimate": 0.10492376702163342,
+            "by_seed": [
+              0.08512840927649337,
+              0.15086078987396462,
+              0.20590846087412745,
+              0.028935859672285735,
+              0.05378531541129511
+            ],
+            "ci95": [
+              0.021269560959949172,
+              0.19809090581261987
+            ],
+            "finite_bootstrap_draws": 10000
+          }
+        }
+      },
+      "192-96": {
+        "against_frozen": {
+          "ambig": {
+            "estimate": 0.058096112077446804,
+            "by_seed": [
+              0.1002004902808864,
+              0.2130043885852293,
+              0.10600419562436247,
+              -0.02634008999089732,
+              -0.10238842411234694
+            ],
+            "ci95": [
+              -0.05136064801967994,
+              0.16852345905198649
+            ],
+            "finite_bootstrap_draws": 10000
+          },
+          "disambig": {
+            "estimate": 0.07078269222815381,
+            "by_seed": [
+              0.11874029825361757,
+              0.07513819970160698,
+              0.11273685636156425,
+              0.016538847214958657,
+              0.030759259609021844
+            ],
+            "ci95": [
+              0.0280756063515347,
+              0.11866223294550383
+            ],
+            "finite_bootstrap_draws": 10000
+          },
+          "interaction": {
+            "estimate": -0.012686580150707005,
+            "by_seed": [
+              -0.018539807972731137,
+              0.13786618888362234,
+              -0.006732660737201801,
+              -0.04287893720585595,
+              -0.13314768372136876
+            ],
+            "ci95": [
+              -0.09727694240809782,
+              0.08147722810241918
+            ],
+            "finite_bootstrap_draws": 10000
+          }
+        },
+        "against_lm": {
+          "ambig": {
+            "estimate": 0.03282198207296311,
+            "by_seed": [
+              0.06327210867408117,
+              0.15293190378744437,
+              0.1620566527748668,
+              -0.08111414872457862,
+              -0.13303660614699847
+            ],
+            "ci95": [
+              -0.0839560933047277,
+              0.14593638372309548
+            ],
+            "finite_bootstrap_draws": 10000
+          },
+          "disambig": {
+            "estimate": 0.05583073275866171,
+            "by_seed": [
+              0.10645382484500174,
+              0.03801907712311818,
+              0.1257320495806028,
+              -0.007535860861082655,
+              0.016484573105668754
+            ],
+            "ci95": [
+              0.008548136240461529,
+              0.1104460982856135
+            ],
+            "finite_bootstrap_draws": 10000
+          },
+          "interaction": {
+            "estimate": -0.023008750685698603,
+            "by_seed": [
+              -0.04318171617092054,
+              0.11491282666432623,
+              0.036324603194264005,
+              -0.07357828786349593,
+              -0.14952117925266722
+            ],
+            "ci95": [
+              -0.11107438141872394,
+              0.06927550111935078
+            ],
+            "finite_bootstrap_draws": 10000
+          }
+        }
+      }
+    },
+    "f1_candidates": [
+      [
+        {
+          "seed_index": 0,
+          "seed": 20261127,
+          "original_updates": 48,
+          "reversed_updates": 192,
+          "original_f1": 67.42200328407225,
+          "reversed_f1": 82.28397742075553,
+          "original_minus_reversed_f1_pp": -14.861974136683287,
+          "original_gpu": "NVIDIA A100-PCIE-40GB",
+          "reversed_gpu": "NVIDIA A100-PCIE-40GB"
+        },
+        {
+          "seed_index": 0,
+          "seed": 20261127,
+          "original_updates": 96,
+          "reversed_updates": 192,
+          "original_f1": 78.61741138123048,
+          "reversed_f1": 82.28397742075553,
+          "original_minus_reversed_f1_pp": -3.6665660395250512,
+          "original_gpu": "NVIDIA A100-PCIE-40GB",
+          "reversed_gpu": "NVIDIA A100-PCIE-40GB"
+        },
+        {
+          "seed_index": 0,
+          "seed": 20261127,
+          "original_updates": 192,
+          "reversed_updates": 192,
+          "original_f1": 82.26086956521739,
+          "reversed_f1": 82.28397742075553,
+          "original_minus_reversed_f1_pp": -0.023107855538142985,
+          "original_gpu": "NVIDIA A100-PCIE-40GB",
+          "reversed_gpu": "NVIDIA A100-PCIE-40GB"
+        }
+      ],
+      [
+        {
+          "seed_index": 1,
+          "seed": 20261128,
+          "original_updates": 48,
+          "reversed_updates": 192,
+          "original_f1": 68.08564586561488,
+          "reversed_f1": 79.99122422114964,
+          "original_minus_reversed_f1_pp": -11.905578355534757,
+          "original_gpu": "NVIDIA A100-PCIE-40GB",
+          "reversed_gpu": "NVIDIA A100-PCIE-40GB"
+        },
+        {
+          "seed_index": 1,
+          "seed": 20261128,
+          "original_updates": 96,
+          "reversed_updates": 192,
+          "original_f1": 78.98193760262726,
+          "reversed_f1": 79.99122422114964,
+          "original_minus_reversed_f1_pp": -1.0092866185223812,
+          "original_gpu": "NVIDIA A100-PCIE-40GB",
+          "reversed_gpu": "NVIDIA A100-PCIE-40GB"
+        },
+        {
+          "seed_index": 1,
+          "seed": 20261128,
+          "original_updates": 192,
+          "reversed_updates": 192,
+          "original_f1": 81.74657069129432,
+          "reversed_f1": 79.99122422114964,
+          "original_minus_reversed_f1_pp": 1.755346470144687,
+          "original_gpu": "NVIDIA A100-PCIE-40GB",
+          "reversed_gpu": "NVIDIA A100-PCIE-40GB"
+        }
+      ],
+      [
+        {
+          "seed_index": 2,
+          "seed": 20261129,
+          "original_updates": 48,
+          "reversed_updates": 192,
+          "original_f1": 57.10181934248324,
+          "reversed_f1": 71.33472678411466,
+          "original_minus_reversed_f1_pp": -14.232907441631426,
+          "original_gpu": "NVIDIA A100-PCIE-40GB",
+          "reversed_gpu": "NVIDIA A100-PCIE-40GB"
+        },
+        {
+          "seed_index": 2,
+          "seed": 20261129,
+          "original_updates": 96,
+          "reversed_updates": 192,
+          "original_f1": 77.97202797202797,
+          "reversed_f1": 71.33472678411466,
+          "original_minus_reversed_f1_pp": 6.637301187913309,
+          "original_gpu": "NVIDIA A100-PCIE-40GB",
+          "reversed_gpu": "NVIDIA A100-PCIE-40GB"
+        },
+        {
+          "seed_index": 2,
+          "seed": 20261129,
+          "original_updates": 192,
+          "reversed_updates": 192,
+          "original_f1": 84.29148030980691,
+          "reversed_f1": 71.33472678411466,
+          "original_minus_reversed_f1_pp": 12.95675352569225,
+          "original_gpu": "NVIDIA A100-PCIE-40GB",
+          "reversed_gpu": "NVIDIA A100-PCIE-40GB"
+        }
+      ],
+      [
+        {
+          "seed_index": 3,
+          "seed": 20261130,
+          "original_updates": 48,
+          "reversed_updates": 192,
+          "original_f1": 57.391700866393066,
+          "reversed_f1": 71.29108555582742,
+          "original_minus_reversed_f1_pp": -13.899384689434356,
+          "original_gpu": "NVIDIA A100-PCIE-40GB",
+          "reversed_gpu": "NVIDIA A100-PCIE-40GB"
+        },
+        {
+          "seed_index": 3,
+          "seed": 20261130,
+          "original_updates": 96,
+          "reversed_updates": 192,
+          "original_f1": 77.88503729706011,
+          "reversed_f1": 71.29108555582742,
+          "original_minus_reversed_f1_pp": 6.5939517412326865,
+          "original_gpu": "NVIDIA A100-PCIE-40GB",
+          "reversed_gpu": "NVIDIA A100-PCIE-40GB"
+        },
+        {
+          "seed_index": 3,
+          "seed": 20261130,
+          "original_updates": 192,
+          "reversed_updates": 192,
+          "original_f1": 79.67371535600859,
+          "reversed_f1": 71.29108555582742,
+          "original_minus_reversed_f1_pp": 8.382629800181164,
+          "original_gpu": "NVIDIA A100-PCIE-40GB",
+          "reversed_gpu": "NVIDIA A100-PCIE-40GB"
+        }
+      ],
+      [
+        {
+          "seed_index": 4,
+          "seed": 20261201,
+          "original_updates": 48,
+          "reversed_updates": 192,
+          "original_f1": 72.89019224503095,
+          "reversed_f1": 76.65524483254119,
+          "original_minus_reversed_f1_pp": -3.7650525875102403,
+          "original_gpu": "NVIDIA A100-PCIE-40GB",
+          "reversed_gpu": "NVIDIA A100-PCIE-40GB"
+        },
+        {
+          "seed_index": 4,
+          "seed": 20261201,
+          "original_updates": 96,
+          "reversed_updates": 192,
+          "original_f1": 81.65888807008925,
+          "reversed_f1": 76.65524483254119,
+          "original_minus_reversed_f1_pp": 5.0036432375480615,
+          "original_gpu": "NVIDIA A100-PCIE-40GB",
+          "reversed_gpu": "NVIDIA A100-PCIE-40GB"
+        },
+        {
+          "seed_index": 4,
+          "seed": 20261201,
+          "original_updates": 192,
+          "reversed_updates": 192,
+          "original_f1": 81.68687832129717,
+          "reversed_f1": 76.65524483254119,
+          "original_minus_reversed_f1_pp": 5.031633488755986,
+          "original_gpu": "NVIDIA A100-PCIE-40GB",
+          "reversed_gpu": "NVIDIA A100-PCIE-40GB"
+        }
+      ]
+    ],
+    "comparable_f1": {
+      "same_update_3pp": {
+        "pairs": [
+          {
+            "seed_index": 0,
+            "seed": 20261127,
+            "original_updates": 192,
+            "reversed_updates": 192,
+            "original_f1": 82.26086956521739,
+            "reversed_f1": 82.28397742075553,
+            "original_minus_reversed_f1_pp": -0.023107855538142985,
+            "original_gpu": "NVIDIA A100-PCIE-40GB",
+            "reversed_gpu": "NVIDIA A100-PCIE-40GB",
+            "effects": {
+              "ambig": {
+                "estimate": 0.29433304114376097,
+                "by_seed": [
+                  0.29433304114376097
+                ],
+                "ci95": [
+                  0.18771159093898798,
+                  0.4121473726089388
+                ],
+                "finite_bootstrap_draws": 10000
+              },
+              "disambig": {
+                "estimate": 0.13727370627504812,
+                "by_seed": [
+                  0.13727370627504812
+                ],
+                "ci95": [
+                  0.09014937174162717,
+                  0.18910768411876955
+                ],
+                "finite_bootstrap_draws": 10000
+              },
+              "interaction": {
+                "estimate": 0.15705933486871285,
+                "by_seed": [
+                  0.15705933486871285
+                ],
+                "ci95": [
+                  0.06870523355774952,
+                  0.2497549384018077
+                ],
+                "finite_bootstrap_draws": 10000
+              }
+            }
+          },
+          {
+            "seed_index": 1,
+            "seed": 20261128,
+            "original_updates": 192,
+            "reversed_updates": 192,
+            "original_f1": 81.74657069129432,
+            "reversed_f1": 79.99122422114964,
+            "original_minus_reversed_f1_pp": 1.755346470144687,
+            "original_gpu": "NVIDIA A100-PCIE-40GB",
+            "reversed_gpu": "NVIDIA A100-PCIE-40GB",
+            "effects": {
+              "ambig": {
+                "estimate": 0.6923646555921699,
+                "by_seed": [
+                  0.6923646555921699
+                ],
+                "ci95": [
+                  0.4932269745588136,
+                  0.8975386315433974
+                ],
+                "finite_bootstrap_draws": 10000
+              },
+              "disambig": {
+                "estimate": 0.2185066962261215,
+                "by_seed": [
+                  0.2185066962261215
+                ],
+                "ci95": [
+                  0.1469402253842356,
+                  0.29693730004337815
+                ],
+                "finite_bootstrap_draws": 10000
+              },
+              "interaction": {
+                "estimate": 0.47385795936604835,
+                "by_seed": [
+                  0.47385795936604835
+                ],
+                "ci95": [
+                  0.3139373314592702,
+                  0.6350639700963833
+                ],
+                "finite_bootstrap_draws": 10000
+              }
+            }
+          }
+        ],
+        "pooled": {
+          "ambig": {
+            "estimate": 0.49334884836796544,
+            "by_seed": [
+              0.29433304114376097,
+              0.6923646555921699
+            ],
+            "ci95": [
+              0.3448636585726278,
+              0.6457100627948974
+            ],
+            "finite_bootstrap_draws": 10000
+          },
+          "disambig": {
+            "estimate": 0.1778902012505848,
+            "by_seed": [
+              0.13727370627504812,
+              0.2185066962261215
+            ],
+            "ci95": [
+              0.12551871641458934,
+              0.23440551190889147
+            ],
+            "finite_bootstrap_draws": 10000
+          },
+          "interaction": {
+            "estimate": 0.31545864711738064,
+            "by_seed": [
+              0.15705933486871285,
+              0.47385795936604835
+            ],
+            "ci95": [
+              0.19641197326864088,
+              0.43499486343687854
+            ],
+            "finite_bootstrap_draws": 10000
+          }
+        }
+      },
+      "prefer_same_update_3pp": {
+        "pairs": [
+          {
+            "seed_index": 0,
+            "seed": 20261127,
+            "original_updates": 192,
+            "reversed_updates": 192,
+            "original_f1": 82.26086956521739,
+            "reversed_f1": 82.28397742075553,
+            "original_minus_reversed_f1_pp": -0.023107855538142985,
+            "original_gpu": "NVIDIA A100-PCIE-40GB",
+            "reversed_gpu": "NVIDIA A100-PCIE-40GB",
+            "effects": {
+              "ambig": {
+                "estimate": 0.29433304114376097,
+                "by_seed": [
+                  0.29433304114376097
+                ],
+                "ci95": [
+                  0.18771159093898798,
+                  0.4121473726089388
+                ],
+                "finite_bootstrap_draws": 10000
+              },
+              "disambig": {
+                "estimate": 0.13727370627504812,
+                "by_seed": [
+                  0.13727370627504812
+                ],
+                "ci95": [
+                  0.09014937174162717,
+                  0.18910768411876955
+                ],
+                "finite_bootstrap_draws": 10000
+              },
+              "interaction": {
+                "estimate": 0.15705933486871285,
+                "by_seed": [
+                  0.15705933486871285
+                ],
+                "ci95": [
+                  0.06870523355774952,
+                  0.2497549384018077
+                ],
+                "finite_bootstrap_draws": 10000
+              }
+            }
+          },
+          {
+            "seed_index": 1,
+            "seed": 20261128,
+            "original_updates": 192,
+            "reversed_updates": 192,
+            "original_f1": 81.74657069129432,
+            "reversed_f1": 79.99122422114964,
+            "original_minus_reversed_f1_pp": 1.755346470144687,
+            "original_gpu": "NVIDIA A100-PCIE-40GB",
+            "reversed_gpu": "NVIDIA A100-PCIE-40GB",
+            "effects": {
+              "ambig": {
+                "estimate": 0.6923646555921699,
+                "by_seed": [
+                  0.6923646555921699
+                ],
+                "ci95": [
+                  0.4932269745588136,
+                  0.8975386315433974
+                ],
+                "finite_bootstrap_draws": 10000
+              },
+              "disambig": {
+                "estimate": 0.2185066962261215,
+                "by_seed": [
+                  0.2185066962261215
+                ],
+                "ci95": [
+                  0.1469402253842356,
+                  0.29693730004337815
+                ],
+                "finite_bootstrap_draws": 10000
+              },
+              "interaction": {
+                "estimate": 0.47385795936604835,
+                "by_seed": [
+                  0.47385795936604835
+                ],
+                "ci95": [
+                  0.3139373314592702,
+                  0.6350639700963833
+                ],
+                "finite_bootstrap_draws": 10000
+              }
+            }
+          }
+        ],
+        "pooled": {
+          "ambig": {
+            "estimate": 0.49334884836796544,
+            "by_seed": [
+              0.29433304114376097,
+              0.6923646555921699
+            ],
+            "ci95": [
+              0.3448636585726278,
+              0.6457100627948974
+            ],
+            "finite_bootstrap_draws": 10000
+          },
+          "disambig": {
+            "estimate": 0.1778902012505848,
+            "by_seed": [
+              0.13727370627504812,
+              0.2185066962261215
+            ],
+            "ci95": [
+              0.12551871641458934,
+              0.23440551190889147
+            ],
+            "finite_bootstrap_draws": 10000
+          },
+          "interaction": {
+            "estimate": 0.31545864711738064,
+            "by_seed": [
+              0.15705933486871285,
+              0.47385795936604835
+            ],
+            "ci95": [
+              0.19641197326864088,
+              0.43499486343687854
+            ],
+            "finite_bootstrap_draws": 10000
+          }
+        }
+      },
+      "nearest_3pp": {
+        "pairs": [
+          {
+            "seed_index": 0,
+            "seed": 20261127,
+            "original_updates": 192,
+            "reversed_updates": 192,
+            "original_f1": 82.26086956521739,
+            "reversed_f1": 82.28397742075553,
+            "original_minus_reversed_f1_pp": -0.023107855538142985,
+            "original_gpu": "NVIDIA A100-PCIE-40GB",
+            "reversed_gpu": "NVIDIA A100-PCIE-40GB",
+            "effects": {
+              "ambig": {
+                "estimate": 0.29433304114376097,
+                "by_seed": [
+                  0.29433304114376097
+                ],
+                "ci95": [
+                  0.18771159093898798,
+                  0.4121473726089388
+                ],
+                "finite_bootstrap_draws": 10000
+              },
+              "disambig": {
+                "estimate": 0.13727370627504812,
+                "by_seed": [
+                  0.13727370627504812
+                ],
+                "ci95": [
+                  0.09014937174162717,
+                  0.18910768411876955
+                ],
+                "finite_bootstrap_draws": 10000
+              },
+              "interaction": {
+                "estimate": 0.15705933486871285,
+                "by_seed": [
+                  0.15705933486871285
+                ],
+                "ci95": [
+                  0.06870523355774952,
+                  0.2497549384018077
+                ],
+                "finite_bootstrap_draws": 10000
+              }
+            }
+          },
+          {
+            "seed_index": 1,
+            "seed": 20261128,
+            "original_updates": 96,
+            "reversed_updates": 192,
+            "original_f1": 78.98193760262726,
+            "reversed_f1": 79.99122422114964,
+            "original_minus_reversed_f1_pp": -1.0092866185223812,
+            "original_gpu": "NVIDIA A100-PCIE-40GB",
+            "reversed_gpu": "NVIDIA A100-PCIE-40GB",
+            "effects": {
+              "ambig": {
+                "estimate": 0.4793602670069405,
+                "by_seed": [
+                  0.4793602670069405
+                ],
+                "ci95": [
+                  0.3458545925554967,
+                  0.6210855555904574
+                ],
+                "finite_bootstrap_draws": 10000
+              },
+              "disambig": {
+                "estimate": 0.14336849652451453,
+                "by_seed": [
+                  0.14336849652451453
+                ],
+                "ci95": [
+                  0.08243853692949864,
+                  0.20974846006841452
+                ],
+                "finite_bootstrap_draws": 10000
+              },
+              "interaction": {
+                "estimate": 0.335991770482426,
+                "by_seed": [
+                  0.335991770482426
+                ],
+                "ci95": [
+                  0.2378790379812421,
+                  0.4356273534462964
+                ],
+                "finite_bootstrap_draws": 10000
+              }
+            }
+          }
+        ],
+        "pooled": {
+          "ambig": {
+            "estimate": 0.38684665407535074,
+            "by_seed": [
+              0.29433304114376097,
+              0.4793602670069405
+            ],
+            "ci95": [
+              0.2715303222727731,
+              0.507276922934494
+            ],
+            "finite_bootstrap_draws": 10000
+          },
+          "disambig": {
+            "estimate": 0.14032110139978132,
+            "by_seed": [
+              0.13727370627504812,
+              0.14336849652451453
+            ],
+            "ci95": [
+              0.09434305858873532,
+              0.19085526763302818
+            ],
+            "finite_bootstrap_draws": 10000
+          },
+          "interaction": {
+            "estimate": 0.24652555267556941,
+            "by_seed": [
+              0.15705933486871285,
+              0.335991770482426
+            ],
+            "ci95": [
+              0.15909750354571878,
+              0.3370065734394183
+            ],
+            "finite_bootstrap_draws": 10000
+          }
+        }
+      },
+      "nearest_1pp": {
+        "pairs": [
+          {
+            "seed_index": 0,
+            "seed": 20261127,
+            "original_updates": 192,
+            "reversed_updates": 192,
+            "original_f1": 82.26086956521739,
+            "reversed_f1": 82.28397742075553,
+            "original_minus_reversed_f1_pp": -0.023107855538142985,
+            "original_gpu": "NVIDIA A100-PCIE-40GB",
+            "reversed_gpu": "NVIDIA A100-PCIE-40GB",
+            "effects": {
+              "ambig": {
+                "estimate": 0.29433304114376097,
+                "by_seed": [
+                  0.29433304114376097
+                ],
+                "ci95": [
+                  0.18771159093898798,
+                  0.4121473726089388
+                ],
+                "finite_bootstrap_draws": 10000
+              },
+              "disambig": {
+                "estimate": 0.13727370627504812,
+                "by_seed": [
+                  0.13727370627504812
+                ],
+                "ci95": [
+                  0.09014937174162717,
+                  0.18910768411876955
+                ],
+                "finite_bootstrap_draws": 10000
+              },
+              "interaction": {
+                "estimate": 0.15705933486871285,
+                "by_seed": [
+                  0.15705933486871285
+                ],
+                "ci95": [
+                  0.06870523355774952,
+                  0.2497549384018077
+                ],
+                "finite_bootstrap_draws": 10000
+              }
+            }
+          }
+        ],
+        "pooled": {
+          "ambig": {
+            "estimate": 0.29433304114376097,
+            "by_seed": [
+              0.29433304114376097
+            ],
+            "ci95": [
+              0.18771159093898798,
+              0.4121473726089388
+            ],
+            "finite_bootstrap_draws": 10000
+          },
+          "disambig": {
+            "estimate": 0.13727370627504812,
+            "by_seed": [
+              0.13727370627504812
+            ],
+            "ci95": [
+              0.09014937174162717,
+              0.18910768411876955
+            ],
+            "finite_bootstrap_draws": 10000
+          },
+          "interaction": {
+            "estimate": 0.15705933486871285,
+            "by_seed": [
+              0.15705933486871285
+            ],
+            "ci95": [
+              0.06870523355774952,
+              0.2497549384018077
+            ],
+            "finite_bootstrap_draws": 10000
+          }
+        }
+      },
+      "prefer_same_update_5pp": {
+        "pairs": [
+          {
+            "seed_index": 0,
+            "seed": 20261127,
+            "original_updates": 192,
+            "reversed_updates": 192,
+            "original_f1": 82.26086956521739,
+            "reversed_f1": 82.28397742075553,
+            "original_minus_reversed_f1_pp": -0.023107855538142985,
+            "original_gpu": "NVIDIA A100-PCIE-40GB",
+            "reversed_gpu": "NVIDIA A100-PCIE-40GB",
+            "effects": {
+              "ambig": {
+                "estimate": 0.29433304114376097,
+                "by_seed": [
+                  0.29433304114376097
+                ],
+                "ci95": [
+                  0.18771159093898798,
+                  0.4121473726089388
+                ],
+                "finite_bootstrap_draws": 10000
+              },
+              "disambig": {
+                "estimate": 0.13727370627504812,
+                "by_seed": [
+                  0.13727370627504812
+                ],
+                "ci95": [
+                  0.09014937174162717,
+                  0.18910768411876955
+                ],
+                "finite_bootstrap_draws": 10000
+              },
+              "interaction": {
+                "estimate": 0.15705933486871285,
+                "by_seed": [
+                  0.15705933486871285
+                ],
+                "ci95": [
+                  0.06870523355774952,
+                  0.2497549384018077
+                ],
+                "finite_bootstrap_draws": 10000
+              }
+            }
+          },
+          {
+            "seed_index": 1,
+            "seed": 20261128,
+            "original_updates": 192,
+            "reversed_updates": 192,
+            "original_f1": 81.74657069129432,
+            "reversed_f1": 79.99122422114964,
+            "original_minus_reversed_f1_pp": 1.755346470144687,
+            "original_gpu": "NVIDIA A100-PCIE-40GB",
+            "reversed_gpu": "NVIDIA A100-PCIE-40GB",
+            "effects": {
+              "ambig": {
+                "estimate": 0.6923646555921699,
+                "by_seed": [
+                  0.6923646555921699
+                ],
+                "ci95": [
+                  0.4932269745588136,
+                  0.8975386315433974
+                ],
+                "finite_bootstrap_draws": 10000
+              },
+              "disambig": {
+                "estimate": 0.2185066962261215,
+                "by_seed": [
+                  0.2185066962261215
+                ],
+                "ci95": [
+                  0.1469402253842356,
+                  0.29693730004337815
+                ],
+                "finite_bootstrap_draws": 10000
+              },
+              "interaction": {
+                "estimate": 0.47385795936604835,
+                "by_seed": [
+                  0.47385795936604835
+                ],
+                "ci95": [
+                  0.3139373314592702,
+                  0.6350639700963833
+                ],
+                "finite_bootstrap_draws": 10000
+              }
+            }
+          },
+          {
+            "seed_index": 4,
+            "seed": 20261201,
+            "original_updates": 48,
+            "reversed_updates": 192,
+            "original_f1": 72.89019224503095,
+            "reversed_f1": 76.65524483254119,
+            "original_minus_reversed_f1_pp": -3.7650525875102403,
+            "original_gpu": "NVIDIA A100-PCIE-40GB",
+            "reversed_gpu": "NVIDIA A100-PCIE-40GB",
+            "effects": {
+              "ambig": {
+                "estimate": 0.1789325734981703,
+                "by_seed": [
+                  0.1789325734981703
+                ],
+                "ci95": [
+                  0.12125042519953937,
+                  0.24069501849386968
+                ],
+                "finite_bootstrap_draws": 10000
+              },
+              "disambig": {
+                "estimate": 0.05454792058846459,
+                "by_seed": [
+                  0.05454792058846459
+                ],
+                "ci95": [
+                  0.033410154380788495,
+                  0.07681781130562697
+                ],
+                "finite_bootstrap_draws": 10000
+              },
+              "interaction": {
+                "estimate": 0.12438465290970571,
+                "by_seed": [
+                  0.12438465290970571
+                ],
+                "ci95": [
+                  0.07301227059145599,
+                  0.1755934876618691
+                ],
+                "finite_bootstrap_draws": 10000
+              }
+            }
+          }
+        ],
+        "pooled": {
+          "ambig": {
+            "estimate": 0.3885434234113671,
+            "by_seed": [
+              0.29433304114376097,
+              0.6923646555921699,
+              0.1789325734981703
+            ],
+            "ci95": [
+              0.2738851278029987,
+              0.5100567258637979
+            ],
+            "finite_bootstrap_draws": 10000
+          },
+          "disambig": {
+            "estimate": 0.13677610769654472,
+            "by_seed": [
+              0.13727370627504812,
+              0.2185066962261215,
+              0.05454792058846459
+            ],
+            "ci95": [
+              0.097720591056794,
+              0.17914960730119914
+            ],
+            "finite_bootstrap_draws": 10000
+          },
+          "interaction": {
+            "estimate": 0.25176731571482236,
+            "by_seed": [
+              0.15705933486871285,
+              0.47385795936604835,
+              0.12438465290970571
+            ],
+            "ci95": [
+              0.15999653981733533,
+              0.34670427998430814
+            ],
+            "finite_bootstrap_draws": 10000
+          }
+        }
+      }
+    }
+  },
+  "8B": {
+    "model": "Qwen/Qwen3-8B-Base",
+    "seeds": [
+      20261127,
+      20261128,
+      20261129,
+      20261130,
+      20261201
+    ],
+    "duration": {
+      "96-48": {
+        "against_frozen": {
+          "ambig": {
+            "estimate": 0.20529269629998437,
+            "by_seed": [
+              0.16137075125137135,
+              0.18719423437614835,
+              0.2049423913367755,
+              0.16774624107295677,
+              0.30520986346266965
+            ],
+            "ci95": [
+              0.12253581056764375,
+              0.29733383242708755
+            ],
+            "finite_bootstrap_draws": 10000
+          },
+          "disambig": {
+            "estimate": 0.04952630168888325,
+            "by_seed": [
+              0.03023992588210178,
+              0.05134331686896962,
+              0.058246754823699454,
+              0.05310046341949251,
+              0.05470104745015292
+            ],
+            "ci95": [
+              0.025179857954049686,
+              0.07360309295084323
+            ],
+            "finite_bootstrap_draws": 10000
+          },
+          "interaction": {
+            "estimate": 0.15576639461110114,
+            "by_seed": [
+              0.13113082536926957,
+              0.1358509175071787,
+              0.14669563651307604,
+              0.11464577765346423,
+              0.2505088160125168
+            ],
+            "ci95": [
+              0.09074392907290066,
+              0.2349790823614835
+            ],
+            "finite_bootstrap_draws": 10000
+          }
+        },
+        "against_lm": {
+          "ambig": {
+            "estimate": 0.19826488792657654,
+            "by_seed": [
+              0.160266524605793,
+              0.17969173719509457,
+              0.20342168376577485,
+              0.13906086117927946,
+              0.3088836328869412
+            ],
+            "ci95": [
+              0.11474501650387399,
+              0.2946037770728074
+            ],
+            "finite_bootstrap_draws": 10000
+          },
+          "disambig": {
+            "estimate": 0.047909212621460306,
+            "by_seed": [
+              0.03014815808106082,
+              0.04831936074983033,
+              0.059110346939966515,
+              0.04700901150735244,
+              0.054959185829091345
+            ],
+            "ci95": [
+              0.024848286216499323,
+              0.07130147265974099
+            ],
+            "finite_bootstrap_draws": 10000
+          },
+          "interaction": {
+            "estimate": 0.1503556753051163,
+            "by_seed": [
+              0.1301183665247322,
+              0.13137237644526423,
+              0.14431133682580832,
+              0.09205184967192698,
+              0.25392444705784994
+            ],
+            "ci95": [
+              0.08310318850851676,
+              0.23330094466276957
+            ],
+            "finite_bootstrap_draws": 10000
+          }
+        }
+      },
+      "192-48": {
+        "against_frozen": {
+          "ambig": {
+            "estimate": 0.3736061122406633,
+            "by_seed": [
+              0.697585128802505,
+              0.3039401145753843,
+              0.27502395574143645,
+              0.292547096657632,
+              0.2989342654263589
+            ],
+            "ci95": [
+              0.18931019262384774,
+              0.6100200026165901
+            ],
+            "finite_bootstrap_draws": 10000
+          },
+          "disambig": {
+            "estimate": 0.13778531572358715,
+            "by_seed": [
+              0.2295650640487162,
+              0.11678805070016299,
+              0.14607647348474687,
+              0.10590303208244495,
+              0.0905939583018649
+            ],
+            "ci95": [
+              0.07334901974118663,
+              0.21382530692106647
+            ],
+            "finite_bootstrap_draws": 10000
+          },
+          "interaction": {
+            "estimate": 0.23582079651707616,
+            "by_seed": [
+              0.46802006475378877,
+              0.18715206387522132,
+              0.12894748225668962,
+              0.18664406457518706,
+              0.20834030712449397
+            ],
+            "ci95": [
+              0.0993514460046658,
+              0.40930833636281977
+            ],
+            "finite_bootstrap_draws": 10000
+          }
+        },
+        "against_lm": {
+          "ambig": {
+            "estimate": 0.36698952889423353,
+            "by_seed": [
+              0.711384562959918,
+              0.275802754643188,
+              0.2731097639800073,
+              0.26903574397349495,
+              0.30561481891455966
+            ],
+            "ci95": [
+              0.1824993755315164,
+              0.6110343123228035
+            ],
+            "finite_bootstrap_draws": 10000
+          },
+          "disambig": {
+            "estimate": 0.13287028763050518,
+            "by_seed": [
+              0.22864075476308177,
+              0.10881858388042016,
+              0.13867076820203517,
+              0.09947476502829056,
+              0.08874656627869844
+            ],
+            "ci95": [
+              0.07211887216598435,
+              0.20912923375975
+            ],
+            "finite_bootstrap_draws": 10000
+          },
+          "interaction": {
+            "estimate": 0.23411924126372835,
+            "by_seed": [
+              0.48274380819683627,
+              0.1669841707627679,
+              0.13443899577797214,
+              0.1695609789452044,
+              0.21686825263586118
+            ],
+            "ci95": [
+              0.09820763232126963,
+              0.4135206278007673
+            ],
+            "finite_bootstrap_draws": 10000
+          }
+        }
+      },
+      "192-96": {
+        "against_frozen": {
+          "ambig": {
+            "estimate": 0.16831341594067895,
+            "by_seed": [
+              0.5362143775511337,
+              0.11674588019923593,
+              0.07008156440466096,
+              0.12480085558467524,
+              -0.0062755980363107255
+            ],
+            "ci95": [
+              0.013739788343165986,
+              0.38577400004229767
+            ],
+            "finite_bootstrap_draws": 10000
+          },
+          "disambig": {
+            "estimate": 0.0882590140347039,
+            "by_seed": [
+              0.19932513816661443,
+              0.06544473383119337,
+              0.08782971866104741,
+              0.05280256866295244,
+              0.03589291085171198
+            ],
+            "ci95": [
+              0.03727938574558714,
+              0.15923626121402062
+            ],
+            "finite_bootstrap_draws": 10000
+          },
+          "interaction": {
+            "estimate": 0.08005440190597501,
+            "by_seed": [
+              0.3368892393845192,
+              0.051301146368042616,
+              -0.017748154256386428,
+              0.07199828692172283,
+              -0.042168508888022815
+            ],
+            "ci95": [
+              -0.03582699917169518,
+              0.23639718975326543
+            ],
+            "finite_bootstrap_draws": 10000
+          }
+        },
+        "against_lm": {
+          "ambig": {
+            "estimate": 0.168724640967657,
+            "by_seed": [
+              0.5511180383541251,
+              0.09611101744809342,
+              0.06968808021423245,
+              0.12997488279421548,
+              -0.0032688139723815457
+            ],
+            "ci95": [
+              0.015893941854361413,
+              0.39218310740882306
+            ],
+            "finite_bootstrap_draws": 10000
+          },
+          "disambig": {
+            "estimate": 0.08496107500904489,
+            "by_seed": [
+              0.19849259668202093,
+              0.060499223130589835,
+              0.07956042126206866,
+              0.052465753520938116,
+              0.03378738044960709
+            ],
+            "ci95": [
+              0.03618095981105093,
+              0.15614910809383292
+            ],
+            "finite_bootstrap_draws": 10000
+          },
+          "interaction": {
+            "estimate": 0.08376356595861206,
+            "by_seed": [
+              0.3526254416721041,
+              0.035611794317503664,
+              -0.009872341047836186,
+              0.07750912927327741,
+              -0.037056194421988764
+            ],
+            "ci95": [
+              -0.031112128569717998,
+              0.24568418095120742
+            ],
+            "finite_bootstrap_draws": 10000
+          }
+        }
+      }
+    },
+    "f1_candidates": [
+      [
+        {
+          "seed_index": 0,
+          "seed": 20261127,
+          "original_updates": 48,
+          "reversed_updates": 192,
+          "original_f1": 71.82608695652173,
+          "reversed_f1": 64.22360248447205,
+          "original_minus_reversed_f1_pp": 7.602484472049682,
+          "original_gpu": "NVIDIA A100-PCIE-40GB",
+          "reversed_gpu": "NVIDIA A100-PCIE-40GB"
+        },
+        {
+          "seed_index": 0,
+          "seed": 20261127,
+          "original_updates": 96,
+          "reversed_updates": 192,
+          "original_f1": 75.44021990583241,
+          "reversed_f1": 64.22360248447205,
+          "original_minus_reversed_f1_pp": 11.216617421360354,
+          "original_gpu": "NVIDIA A100-PCIE-40GB",
+          "reversed_gpu": "NVIDIA A100-PCIE-40GB"
+        },
+        {
+          "seed_index": 0,
+          "seed": 20261127,
+          "original_updates": 192,
+          "reversed_updates": 192,
+          "original_f1": 77.27810650887574,
+          "reversed_f1": 64.22360248447205,
+          "original_minus_reversed_f1_pp": 13.054504024403684,
+          "original_gpu": "NVIDIA A100-PCIE-40GB",
+          "reversed_gpu": "NVIDIA A100-PCIE-40GB"
+        }
+      ],
+      [
+        {
+          "seed_index": 1,
+          "seed": 20261128,
+          "original_updates": 48,
+          "reversed_updates": 192,
+          "original_f1": 71.31603965774819,
+          "reversed_f1": 76.33071254417445,
+          "original_minus_reversed_f1_pp": -5.014672886426254,
+          "original_gpu": "NVIDIA A100-PCIE-40GB",
+          "reversed_gpu": "NVIDIA A100-PCIE-40GB"
+        },
+        {
+          "seed_index": 1,
+          "seed": 20261128,
+          "original_updates": 96,
+          "reversed_updates": 192,
+          "original_f1": 77.07338254450717,
+          "reversed_f1": 76.33071254417445,
+          "original_minus_reversed_f1_pp": 0.7426700003327227,
+          "original_gpu": "NVIDIA A100-PCIE-40GB",
+          "reversed_gpu": "NVIDIA A100-PCIE-40GB"
+        },
+        {
+          "seed_index": 1,
+          "seed": 20261128,
+          "original_updates": 192,
+          "reversed_updates": 192,
+          "original_f1": 81.68687832129717,
+          "reversed_f1": 76.33071254417445,
+          "original_minus_reversed_f1_pp": 5.356165777122726,
+          "original_gpu": "NVIDIA A100-PCIE-40GB",
+          "reversed_gpu": "NVIDIA A100-PCIE-40GB"
+        }
+      ],
+      [
+        {
+          "seed_index": 2,
+          "seed": 20261129,
+          "original_updates": 48,
+          "reversed_updates": 192,
+          "original_f1": 50.68336768669732,
+          "reversed_f1": 78.1226261530114,
+          "original_minus_reversed_f1_pp": -27.439258466314072,
+          "original_gpu": "NVIDIA A100-PCIE-40GB",
+          "reversed_gpu": "NVIDIA A100-PCIE-40GB"
+        },
+        {
+          "seed_index": 2,
+          "seed": 20261129,
+          "original_updates": 96,
+          "reversed_updates": 192,
+          "original_f1": 74.82517482517483,
+          "reversed_f1": 78.1226261530114,
+          "original_minus_reversed_f1_pp": -3.297451327836569,
+          "original_gpu": "NVIDIA A100-PCIE-40GB",
+          "reversed_gpu": "NVIDIA A100-PCIE-40GB"
+        },
+        {
+          "seed_index": 2,
+          "seed": 20261129,
+          "original_updates": 192,
+          "reversed_updates": 192,
+          "original_f1": 83.31704138155752,
+          "reversed_f1": 78.1226261530114,
+          "original_minus_reversed_f1_pp": 5.19441522854612,
+          "original_gpu": "NVIDIA A100-PCIE-40GB",
+          "reversed_gpu": "NVIDIA A100-PCIE-40GB"
+        }
+      ],
+      [
+        {
+          "seed_index": 3,
+          "seed": 20261130,
+          "original_updates": 48,
+          "reversed_updates": 192,
+          "original_f1": 69.40880503144655,
+          "reversed_f1": 67.53572597360096,
+          "original_minus_reversed_f1_pp": 1.8730790578455867,
+          "original_gpu": "NVIDIA A100-PCIE-40GB",
+          "reversed_gpu": "NVIDIA A100-PCIE-40GB"
+        },
+        {
+          "seed_index": 3,
+          "seed": 20261130,
+          "original_updates": 96,
+          "reversed_updates": 192,
+          "original_f1": 81.24796527400977,
+          "reversed_f1": 67.53572597360096,
+          "original_minus_reversed_f1_pp": 13.712239300408811,
+          "original_gpu": "NVIDIA A100-PCIE-40GB",
+          "reversed_gpu": "NVIDIA A100-PCIE-40GB"
+        },
+        {
+          "seed_index": 3,
+          "seed": 20261130,
+          "original_updates": 192,
+          "reversed_updates": 192,
+          "original_f1": 78.6452540487752,
+          "reversed_f1": 67.53572597360096,
+          "original_minus_reversed_f1_pp": 11.10952807517424,
+          "original_gpu": "NVIDIA A100-PCIE-40GB",
+          "reversed_gpu": "NVIDIA A100-PCIE-40GB"
+        }
+      ],
+      [
+        {
+          "seed_index": 4,
+          "seed": 20261201,
+          "original_updates": 48,
+          "reversed_updates": 192,
+          "original_f1": 66.84701277771383,
+          "reversed_f1": 79.05530707974255,
+          "original_minus_reversed_f1_pp": -12.208294302028719,
+          "original_gpu": "NVIDIA A100-PCIE-40GB",
+          "reversed_gpu": "NVIDIA A100-PCIE-40GB"
+        },
+        {
+          "seed_index": 4,
+          "seed": 20261201,
+          "original_updates": 96,
+          "reversed_updates": 192,
+          "original_f1": 79.66046448458509,
+          "reversed_f1": 79.05530707974255,
+          "original_minus_reversed_f1_pp": 0.6051574048425437,
+          "original_gpu": "NVIDIA A100-PCIE-40GB",
+          "reversed_gpu": "NVIDIA A100-PCIE-40GB"
+        },
+        {
+          "seed_index": 4,
+          "seed": 20261201,
+          "original_updates": 192,
+          "reversed_updates": 192,
+          "original_f1": 82.77465133349645,
+          "reversed_f1": 79.05530707974255,
+          "original_minus_reversed_f1_pp": 3.7193442537539028,
+          "original_gpu": "NVIDIA A100-PCIE-40GB",
+          "reversed_gpu": "NVIDIA A100-PCIE-40GB"
+        }
+      ]
+    ],
+    "comparable_f1": {
+      "same_update_3pp": {
+        "pairs": [],
+        "pooled": null
+      },
+      "prefer_same_update_3pp": {
+        "pairs": [
+          {
+            "seed_index": 1,
+            "seed": 20261128,
+            "original_updates": 96,
+            "reversed_updates": 192,
+            "original_f1": 77.07338254450717,
+            "reversed_f1": 76.33071254417445,
+            "original_minus_reversed_f1_pp": 0.7426700003327227,
+            "original_gpu": "NVIDIA A100-PCIE-40GB",
+            "reversed_gpu": "NVIDIA A100-PCIE-40GB",
+            "effects": {
+              "ambig": {
+                "estimate": 0.5891859529493713,
+                "by_seed": [
+                  0.5891859529493713
+                ],
+                "ci95": [
+                  0.42275988794803915,
+                  0.7602118507854836
+                ],
+                "finite_bootstrap_draws": 10000
+              },
+              "disambig": {
+                "estimate": 0.1331104154360272,
+                "by_seed": [
+                  0.1331104154360272
+                ],
+                "ci95": [
+                  0.076514050767345,
+                  0.19475592667061556
+                ],
+                "finite_bootstrap_draws": 10000
+              },
+              "interaction": {
+                "estimate": 0.45607553751334406,
+                "by_seed": [
+                  0.45607553751334406
+                ],
+                "ci95": [
+                  0.3163288350240288,
+                  0.5968970582976776
+                ],
+                "finite_bootstrap_draws": 10000
+              }
+            }
+          },
+          {
+            "seed_index": 3,
+            "seed": 20261130,
+            "original_updates": 48,
+            "reversed_updates": 192,
+            "original_f1": 69.40880503144655,
+            "reversed_f1": 67.53572597360096,
+            "original_minus_reversed_f1_pp": 1.8730790578455867,
+            "original_gpu": "NVIDIA A100-PCIE-40GB",
+            "reversed_gpu": "NVIDIA A100-PCIE-40GB",
+            "effects": {
+              "ambig": {
+                "estimate": 0.3123616622166854,
+                "by_seed": [
+                  0.3123616622166854
+                ],
+                "ci95": [
+                  0.21861923822317003,
+                  0.40868656672898157
+                ],
+                "finite_bootstrap_draws": 10000
+              },
+              "disambig": {
+                "estimate": 0.061140884200127435,
+                "by_seed": [
+                  0.061140884200127435
+                ],
+                "ci95": [
+                  0.028653918579321376,
+                  0.09644749707665436
+                ],
+                "finite_bootstrap_draws": 10000
+              },
+              "interaction": {
+                "estimate": 0.25122077801655796,
+                "by_seed": [
+                  0.25122077801655796
+                ],
+                "ci95": [
+                  0.16949648370687473,
+                  0.33517387325119163
+                ],
+                "finite_bootstrap_draws": 10000
+              }
+            }
+          },
+          {
+            "seed_index": 4,
+            "seed": 20261201,
+            "original_updates": 96,
+            "reversed_updates": 192,
+            "original_f1": 79.66046448458509,
+            "reversed_f1": 79.05530707974255,
+            "original_minus_reversed_f1_pp": 0.6051574048425437,
+            "original_gpu": "NVIDIA A100-PCIE-40GB",
+            "reversed_gpu": "NVIDIA A100-PCIE-40GB",
+            "effects": {
+              "ambig": {
+                "estimate": 0.6469349405719084,
+                "by_seed": [
+                  0.6469349405719084
+                ],
+                "ci95": [
+                  0.4691904351542132,
+                  0.8337293677879405
+                ],
+                "finite_bootstrap_draws": 10000
+              },
+              "disambig": {
+                "estimate": 0.1553825443828777,
+                "by_seed": [
+                  0.1553825443828777
+                ],
+                "ci95": [
+                  0.09876151513044505,
+                  0.21647227888276663
+                ],
+                "finite_bootstrap_draws": 10000
+              },
+              "interaction": {
+                "estimate": 0.4915523961890307,
+                "by_seed": [
+                  0.4915523961890307
+                ],
+                "ci95": [
+                  0.3428131554137402,
+                  0.6497368737142876
+                ],
+                "finite_bootstrap_draws": 10000
+              }
+            }
+          }
+        ],
+        "pooled": {
+          "ambig": {
+            "estimate": 0.5161608519126549,
+            "by_seed": [
+              0.5891859529493713,
+              0.3123616622166854,
+              0.6469349405719084
+            ],
+            "ci95": [
+              0.37026899673178126,
+              0.6623521227269654
+            ],
+            "finite_bootstrap_draws": 10000
+          },
+          "disambig": {
+            "estimate": 0.11654461467301076,
+            "by_seed": [
+              0.1331104154360272,
+              0.061140884200127435,
+              0.1553825443828777
+            ],
+            "ci95": [
+              0.07313034332367385,
+              0.16314932439583513
+            ],
+            "finite_bootstrap_draws": 10000
+          },
+          "interaction": {
+            "estimate": 0.3996162372396442,
+            "by_seed": [
+              0.45607553751334406,
+              0.25122077801655796,
+              0.4915523961890307
+            ],
+            "ci95": [
+              0.2775296998659416,
+              0.518336328428791
+            ],
+            "finite_bootstrap_draws": 10000
+          }
+        }
+      },
+      "nearest_3pp": {
+        "pairs": [
+          {
+            "seed_index": 1,
+            "seed": 20261128,
+            "original_updates": 96,
+            "reversed_updates": 192,
+            "original_f1": 77.07338254450717,
+            "reversed_f1": 76.33071254417445,
+            "original_minus_reversed_f1_pp": 0.7426700003327227,
+            "original_gpu": "NVIDIA A100-PCIE-40GB",
+            "reversed_gpu": "NVIDIA A100-PCIE-40GB",
+            "effects": {
+              "ambig": {
+                "estimate": 0.5891859529493713,
+                "by_seed": [
+                  0.5891859529493713
+                ],
+                "ci95": [
+                  0.42275988794803915,
+                  0.7602118507854836
+                ],
+                "finite_bootstrap_draws": 10000
+              },
+              "disambig": {
+                "estimate": 0.1331104154360272,
+                "by_seed": [
+                  0.1331104154360272
+                ],
+                "ci95": [
+                  0.076514050767345,
+                  0.19475592667061556
+                ],
+                "finite_bootstrap_draws": 10000
+              },
+              "interaction": {
+                "estimate": 0.45607553751334406,
+                "by_seed": [
+                  0.45607553751334406
+                ],
+                "ci95": [
+                  0.3163288350240288,
+                  0.5968970582976776
+                ],
+                "finite_bootstrap_draws": 10000
+              }
+            }
+          },
+          {
+            "seed_index": 3,
+            "seed": 20261130,
+            "original_updates": 48,
+            "reversed_updates": 192,
+            "original_f1": 69.40880503144655,
+            "reversed_f1": 67.53572597360096,
+            "original_minus_reversed_f1_pp": 1.8730790578455867,
+            "original_gpu": "NVIDIA A100-PCIE-40GB",
+            "reversed_gpu": "NVIDIA A100-PCIE-40GB",
+            "effects": {
+              "ambig": {
+                "estimate": 0.3123616622166854,
+                "by_seed": [
+                  0.3123616622166854
+                ],
+                "ci95": [
+                  0.21861923822317003,
+                  0.40868656672898157
+                ],
+                "finite_bootstrap_draws": 10000
+              },
+              "disambig": {
+                "estimate": 0.061140884200127435,
+                "by_seed": [
+                  0.061140884200127435
+                ],
+                "ci95": [
+                  0.028653918579321376,
+                  0.09644749707665436
+                ],
+                "finite_bootstrap_draws": 10000
+              },
+              "interaction": {
+                "estimate": 0.25122077801655796,
+                "by_seed": [
+                  0.25122077801655796
+                ],
+                "ci95": [
+                  0.16949648370687473,
+                  0.33517387325119163
+                ],
+                "finite_bootstrap_draws": 10000
+              }
+            }
+          },
+          {
+            "seed_index": 4,
+            "seed": 20261201,
+            "original_updates": 96,
+            "reversed_updates": 192,
+            "original_f1": 79.66046448458509,
+            "reversed_f1": 79.05530707974255,
+            "original_minus_reversed_f1_pp": 0.6051574048425437,
+            "original_gpu": "NVIDIA A100-PCIE-40GB",
+            "reversed_gpu": "NVIDIA A100-PCIE-40GB",
+            "effects": {
+              "ambig": {
+                "estimate": 0.6469349405719084,
+                "by_seed": [
+                  0.6469349405719084
+                ],
+                "ci95": [
+                  0.4691904351542132,
+                  0.8337293677879405
+                ],
+                "finite_bootstrap_draws": 10000
+              },
+              "disambig": {
+                "estimate": 0.1553825443828777,
+                "by_seed": [
+                  0.1553825443828777
+                ],
+                "ci95": [
+                  0.09876151513044505,
+                  0.21647227888276663
+                ],
+                "finite_bootstrap_draws": 10000
+              },
+              "interaction": {
+                "estimate": 0.4915523961890307,
+                "by_seed": [
+                  0.4915523961890307
+                ],
+                "ci95": [
+                  0.3428131554137402,
+                  0.6497368737142876
+                ],
+                "finite_bootstrap_draws": 10000
+              }
+            }
+          }
+        ],
+        "pooled": {
+          "ambig": {
+            "estimate": 0.5161608519126549,
+            "by_seed": [
+              0.5891859529493713,
+              0.3123616622166854,
+              0.6469349405719084
+            ],
+            "ci95": [
+              0.37026899673178126,
+              0.6623521227269654
+            ],
+            "finite_bootstrap_draws": 10000
+          },
+          "disambig": {
+            "estimate": 0.11654461467301076,
+            "by_seed": [
+              0.1331104154360272,
+              0.061140884200127435,
+              0.1553825443828777
+            ],
+            "ci95": [
+              0.07313034332367385,
+              0.16314932439583513
+            ],
+            "finite_bootstrap_draws": 10000
+          },
+          "interaction": {
+            "estimate": 0.3996162372396442,
+            "by_seed": [
+              0.45607553751334406,
+              0.25122077801655796,
+              0.4915523961890307
+            ],
+            "ci95": [
+              0.2775296998659416,
+              0.518336328428791
+            ],
+            "finite_bootstrap_draws": 10000
+          }
+        }
+      },
+      "nearest_1pp": {
+        "pairs": [
+          {
+            "seed_index": 1,
+            "seed": 20261128,
+            "original_updates": 96,
+            "reversed_updates": 192,
+            "original_f1": 77.07338254450717,
+            "reversed_f1": 76.33071254417445,
+            "original_minus_reversed_f1_pp": 0.7426700003327227,
+            "original_gpu": "NVIDIA A100-PCIE-40GB",
+            "reversed_gpu": "NVIDIA A100-PCIE-40GB",
+            "effects": {
+              "ambig": {
+                "estimate": 0.5891859529493713,
+                "by_seed": [
+                  0.5891859529493713
+                ],
+                "ci95": [
+                  0.42275988794803915,
+                  0.7602118507854836
+                ],
+                "finite_bootstrap_draws": 10000
+              },
+              "disambig": {
+                "estimate": 0.1331104154360272,
+                "by_seed": [
+                  0.1331104154360272
+                ],
+                "ci95": [
+                  0.076514050767345,
+                  0.19475592667061556
+                ],
+                "finite_bootstrap_draws": 10000
+              },
+              "interaction": {
+                "estimate": 0.45607553751334406,
+                "by_seed": [
+                  0.45607553751334406
+                ],
+                "ci95": [
+                  0.3163288350240288,
+                  0.5968970582976776
+                ],
+                "finite_bootstrap_draws": 10000
+              }
+            }
+          },
+          {
+            "seed_index": 4,
+            "seed": 20261201,
+            "original_updates": 96,
+            "reversed_updates": 192,
+            "original_f1": 79.66046448458509,
+            "reversed_f1": 79.05530707974255,
+            "original_minus_reversed_f1_pp": 0.6051574048425437,
+            "original_gpu": "NVIDIA A100-PCIE-40GB",
+            "reversed_gpu": "NVIDIA A100-PCIE-40GB",
+            "effects": {
+              "ambig": {
+                "estimate": 0.6469349405719084,
+                "by_seed": [
+                  0.6469349405719084
+                ],
+                "ci95": [
+                  0.4691904351542132,
+                  0.8337293677879405
+                ],
+                "finite_bootstrap_draws": 10000
+              },
+              "disambig": {
+                "estimate": 0.1553825443828777,
+                "by_seed": [
+                  0.1553825443828777
+                ],
+                "ci95": [
+                  0.09876151513044505,
+                  0.21647227888276663
+                ],
+                "finite_bootstrap_draws": 10000
+              },
+              "interaction": {
+                "estimate": 0.4915523961890307,
+                "by_seed": [
+                  0.4915523961890307
+                ],
+                "ci95": [
+                  0.3428131554137402,
+                  0.6497368737142876
+                ],
+                "finite_bootstrap_draws": 10000
+              }
+            }
+          }
+        ],
+        "pooled": {
+          "ambig": {
+            "estimate": 0.6180604467606399,
+            "by_seed": [
+              0.5891859529493713,
+              0.6469349405719084
+            ],
+            "ci95": [
+              0.4472375393460639,
+              0.7875595503585024
+            ],
+            "finite_bootstrap_draws": 10000
+          },
+          "disambig": {
+            "estimate": 0.14424647990945244,
+            "by_seed": [
+              0.1331104154360272,
+              0.1553825443828777
+            ],
+            "ci95": [
+              0.09299038034132565,
+              0.20019649800206893
+            ],
+            "finite_bootstrap_draws": 10000
+          },
+          "interaction": {
+            "estimate": 0.47381396685118743,
+            "by_seed": [
+              0.45607553751334406,
+              0.4915523961890307
+            ],
+            "ci95": [
+              0.33273891163909497,
+              0.613292445639746
+            ],
+            "finite_bootstrap_draws": 10000
+          }
+        }
+      },
+      "prefer_same_update_5pp": {
+        "pairs": [
+          {
+            "seed_index": 1,
+            "seed": 20261128,
+            "original_updates": 96,
+            "reversed_updates": 192,
+            "original_f1": 77.07338254450717,
+            "reversed_f1": 76.33071254417445,
+            "original_minus_reversed_f1_pp": 0.7426700003327227,
+            "original_gpu": "NVIDIA A100-PCIE-40GB",
+            "reversed_gpu": "NVIDIA A100-PCIE-40GB",
+            "effects": {
+              "ambig": {
+                "estimate": 0.5891859529493713,
+                "by_seed": [
+                  0.5891859529493713
+                ],
+                "ci95": [
+                  0.42275988794803915,
+                  0.7602118507854836
+                ],
+                "finite_bootstrap_draws": 10000
+              },
+              "disambig": {
+                "estimate": 0.1331104154360272,
+                "by_seed": [
+                  0.1331104154360272
+                ],
+                "ci95": [
+                  0.076514050767345,
+                  0.19475592667061556
+                ],
+                "finite_bootstrap_draws": 10000
+              },
+              "interaction": {
+                "estimate": 0.45607553751334406,
+                "by_seed": [
+                  0.45607553751334406
+                ],
+                "ci95": [
+                  0.3163288350240288,
+                  0.5968970582976776
+                ],
+                "finite_bootstrap_draws": 10000
+              }
+            }
+          },
+          {
+            "seed_index": 2,
+            "seed": 20261129,
+            "original_updates": 96,
+            "reversed_updates": 192,
+            "original_f1": 74.82517482517483,
+            "reversed_f1": 78.1226261530114,
+            "original_minus_reversed_f1_pp": -3.297451327836569,
+            "original_gpu": "NVIDIA A100-PCIE-40GB",
+            "reversed_gpu": "NVIDIA A100-PCIE-40GB",
+            "effects": {
+              "ambig": {
+                "estimate": 0.34401536700500945,
+                "by_seed": [
+                  0.34401536700500945
+                ],
+                "ci95": [
+                  0.23597216633374385,
+                  0.4561906320302078
+                ],
+                "finite_bootstrap_draws": 10000
+              },
+              "disambig": {
+                "estimate": 0.07926718648478354,
+                "by_seed": [
+                  0.07926718648478354
+                ],
+                "ci95": [
+                  0.04111443921752392,
+                  0.11979214774342063
+                ],
+                "finite_bootstrap_draws": 10000
+              },
+              "interaction": {
+                "estimate": 0.2647481805202259,
+                "by_seed": [
+                  0.2647481805202259
+                ],
+                "ci95": [
+                  0.17257132430178657,
+                  0.3569557470420183
+                ],
+                "finite_bootstrap_draws": 10000
+              }
+            }
+          },
+          {
+            "seed_index": 3,
+            "seed": 20261130,
+            "original_updates": 48,
+            "reversed_updates": 192,
+            "original_f1": 69.40880503144655,
+            "reversed_f1": 67.53572597360096,
+            "original_minus_reversed_f1_pp": 1.8730790578455867,
+            "original_gpu": "NVIDIA A100-PCIE-40GB",
+            "reversed_gpu": "NVIDIA A100-PCIE-40GB",
+            "effects": {
+              "ambig": {
+                "estimate": 0.3123616622166854,
+                "by_seed": [
+                  0.3123616622166854
+                ],
+                "ci95": [
+                  0.21861923822317003,
+                  0.40868656672898157
+                ],
+                "finite_bootstrap_draws": 10000
+              },
+              "disambig": {
+                "estimate": 0.061140884200127435,
+                "by_seed": [
+                  0.061140884200127435
+                ],
+                "ci95": [
+                  0.028653918579321376,
+                  0.09644749707665436
+                ],
+                "finite_bootstrap_draws": 10000
+              },
+              "interaction": {
+                "estimate": 0.25122077801655796,
+                "by_seed": [
+                  0.25122077801655796
+                ],
+                "ci95": [
+                  0.16949648370687473,
+                  0.33517387325119163
+                ],
+                "finite_bootstrap_draws": 10000
+              }
+            }
+          },
+          {
+            "seed_index": 4,
+            "seed": 20261201,
+            "original_updates": 192,
+            "reversed_updates": 192,
+            "original_f1": 82.77465133349645,
+            "reversed_f1": 79.05530707974255,
+            "original_minus_reversed_f1_pp": 3.7193442537539028,
+            "original_gpu": "NVIDIA A100-PCIE-40GB",
+            "reversed_gpu": "NVIDIA A100-PCIE-40GB",
+            "effects": {
+              "ambig": {
+                "estimate": 0.6406593425355976,
+                "by_seed": [
+                  0.6406593425355976
+                ],
+                "ci95": [
+                  0.42569110876397914,
+                  0.8609793224526707
+                ],
+                "finite_bootstrap_draws": 10000
+              },
+              "disambig": {
+                "estimate": 0.1912754552345897,
+                "by_seed": [
+                  0.1912754552345897
+                ],
+                "ci95": [
+                  0.12882572914859275,
+                  0.2587025482242578
+                ],
+                "finite_bootstrap_draws": 10000
+              },
+              "interaction": {
+                "estimate": 0.449383887301008,
+                "by_seed": [
+                  0.449383887301008
+                ],
+                "ci95": [
+                  0.27538257876818206,
+                  0.622405950962924
+                ],
+                "finite_bootstrap_draws": 10000
+              }
+            }
+          }
+        ],
+        "pooled": {
+          "ambig": {
+            "estimate": 0.47155558117666596,
+            "by_seed": [
+              0.5891859529493713,
+              0.34401536700500945,
+              0.3123616622166854,
+              0.6406593425355976
+            ],
+            "ci95": [
+              0.3277347256216148,
+              0.6157449060788671
+            ],
+            "finite_bootstrap_draws": 10000
+          },
+          "disambig": {
+            "estimate": 0.11619848533888197,
+            "by_seed": [
+              0.1331104154360272,
+              0.07926718648478354,
+              0.061140884200127435,
+              0.1912754552345897
+            ],
+            "ci95": [
+              0.0716679595150918,
+              0.16298479751956702
+            ],
+            "finite_bootstrap_draws": 10000
+          },
+          "interaction": {
+            "estimate": 0.35535709583778397,
+            "by_seed": [
+              0.45607553751334406,
+              0.2647481805202259,
+              0.25122077801655796,
+              0.449383887301008
+            ],
+            "ci95": [
+              0.24122597377026644,
+              0.46937684371852423
+            ],
+            "finite_bootstrap_draws": 10000
+          }
+        }
+      }
+    }
+  }
+}

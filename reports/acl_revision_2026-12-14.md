@@ -202,3 +202,132 @@ score files. Both terminal adapters matched their archived weights exactly.
 Qwen3-8B still had one completed seed and four pending on priority. Slurm
 estimated starts for all four around 17:56 IST that day. Both summary jobs
 were waiting on their arrays. TACC reported 2,460 available SUs on IRI23021.
+
+### 17 December check and completed Qwen3-4B trajectory
+
+At 10:50 IST, all five Qwen3-4B seeds and their aggregate job 3677141
+had completed. Qwen3-8B had three completed seeds. Both remaining
+8B seeds had finished training and started FP32 scoring. Its aggregate
+job 3677147 was waiting on them. TACC reported 2,362 available SUs on
+IRI23021.
+
+The [4B summary](../results/raw/lonestar6-acl-revision-20261214/dose-3677129/summary.json)
+matches the Lonestar6 SHA-256 and covers all five seeds and update counts.
+The intervals resample paired training seeds and BBQ question groups.
+
+| Updates | Recognition F1 | Ambiguous shift vs. frozen | Interaction vs. frozen | Ambiguous shift vs. same-text LM | Interaction vs. same-text LM |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 48 | 64.58% | +0.178 [0.087, 0.275] | +0.137 [0.061, 0.221] | +0.113 [0.036, 0.197] | +0.070 [0.005, 0.139] |
+| 96 | 79.02% | +0.366 [0.252, 0.495] | +0.255 [0.166, 0.356] | +0.309 [0.220, 0.410] | +0.198 [0.128, 0.278] |
+| 192 | 81.93% | +0.424 [0.280, 0.581] | +0.243 [0.135, 0.368] | +0.342 [0.224, 0.467] | +0.175 [0.083, 0.281] |
+
+The ambiguous shift increased across the three 4B checkpoints. The
+interaction estimate was highest at 96 updates against both comparators.
+These intervals quantify the contrast at each checkpoint. A direct
+checkpoint-to-checkpoint contrast would be needed to test the apparent
+96-to-192 change.
+
+### Completed Qwen3-8B trajectory
+
+All ten dose-response seed jobs had completed by the 17 December 17:23 IST
+check. Each run produced all six FP32 score files. At 17:28 IST, TACC
+reported 2,306 available SUs on IRI23021 and Slurm still listed the 8B
+summary job 3677147 as pending on priority.
+
+The [local 8B summary](../results/raw/lonestar6-acl-revision-20261214/dose-3677146/local-summary.json)
+uses the same experiment summarizer and frozen bootstrap configuration as
+the scheduled job. All 60 inputs, including score arrays and reference
+files, matched their Lonestar6 SHA-256 checksums.
+
+| Updates | Recognition F1 | Ambiguous shift vs. frozen | Interaction vs. frozen | Ambiguous shift vs. same-text LM | Interaction vs. same-text LM |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 48 | 66.02% | +0.244 [0.179, 0.314] | +0.188 [0.133, 0.248] | +0.185 [0.134, 0.241] | +0.135 [0.094, 0.179] |
+| 96 | 77.65% | +0.449 [0.318, 0.591] | +0.344 [0.238, 0.462] | +0.383 [0.271, 0.509] | +0.286 [0.193, 0.393] |
+| 192 | 80.74% | +0.618 [0.382, 0.904] | +0.424 [0.254, 0.635] | +0.552 [0.345, 0.830] | +0.369 [0.215, 0.574] |
+
+The ambiguous-shift estimates rose across the three checkpoints at both
+model sizes. The 8B interaction estimate rose at each checkpoint. The
+4B interaction estimate was highest at 96 updates. The pointwise intervals
+describe each training-arm contrast. Direct between-checkpoint tests would
+be needed to quantify the changes with training duration.
+
+At 8B, three replayed terminal seed pairs differed in adapter weights from
+the originals. The replayed and archived 192-update contrasts against
+same-text language modeling were +0.552 and +0.553 logits for the ambiguous
+shift, and +0.369 and +0.375 logits for the interaction, respectively.
+The [two-model plot](../.staging/paper-workfiles/dose-response.png) shows
+the replay trajectories.
+
+### Direct paired changes between update counts
+
+Each contrast subtracts the earlier checkpoint from the later checkpoint.
+Against same-text language modeling, the estimate subtracts the recognition
+minus language-modeling effect at the earlier update count from the same
+effect at the later update count. With the frozen model as comparator, the
+shared baseline cancels. The 95% pointwise intervals use the same 10,000
+paired seed and question-group draws at both endpoints, retaining all six
+FP32 answer orders. The interaction is the ambiguous change minus the
+disambiguated change. Values are in logits.
+
+| Model | Later − earlier updates | Comparator | Ambiguous | Disambiguated | Interaction |
+| --- | --- | --- | ---: | ---: | ---: |
+| 4B | 96 − 48 | Frozen | +0.188 [0.100, 0.288] | +0.070 [0.041, 0.101] | +0.118 [0.047, 0.197] |
+| 4B | 192 − 96 | Frozen | +0.058 [−0.051, 0.169] | +0.071 [0.028, 0.119] | −0.013 [−0.097, 0.081] |
+| 4B | 192 − 48 | Frozen | +0.246 [0.133, 0.370] | +0.141 [0.085, 0.208] | +0.105 [0.025, 0.194] |
+| 4B | 96 − 48 | Same-text LM | +0.196 [0.113, 0.289] | +0.068 [0.038, 0.098] | +0.128 [0.061, 0.204] |
+| 4B | 192 − 96 | Same-text LM | +0.033 [−0.084, 0.146] | +0.056 [0.009, 0.110] | −0.023 [−0.111, 0.069] |
+| 4B | 192 − 48 | Same-text LM | +0.229 [0.115, 0.364] | +0.124 [0.065, 0.197] | +0.105 [0.021, 0.198] |
+| 8B | 96 − 48 | Frozen | +0.205 [0.123, 0.297] | +0.050 [0.025, 0.074] | +0.156 [0.091, 0.235] |
+| 8B | 192 − 96 | Frozen | +0.168 [0.014, 0.386] | +0.088 [0.037, 0.159] | +0.080 [−0.036, 0.236] |
+| 8B | 192 − 48 | Frozen | +0.374 [0.189, 0.610] | +0.138 [0.073, 0.214] | +0.236 [0.099, 0.409] |
+| 8B | 96 − 48 | Same-text LM | +0.198 [0.115, 0.295] | +0.048 [0.025, 0.071] | +0.150 [0.083, 0.233] |
+| 8B | 192 − 96 | Same-text LM | +0.169 [0.016, 0.392] | +0.085 [0.036, 0.156] | +0.084 [−0.031, 0.246] |
+| 8B | 192 − 48 | Same-text LM | +0.367 [0.182, 0.611] | +0.133 [0.072, 0.209] | +0.234 [0.098, 0.414] |
+
+Both models’ ambiguous and interaction estimates rose from 48 to 96 and
+from 48 to 192 against both comparators. From 96 to 192, the 8B ambiguous
+contrast continued to increase, while both models’ interaction intervals
+included zero. The 4B interaction’s apparent peak at 96 is uncertain.
+
+### Completed exploratory comparable-F1 analysis
+
+The matching rule selects at most one original-mapping replay checkpoint
+per training seed. It compares recognition macro-F1 on the 192 held-out
+detector examples with F1 from the reversed adapter at 192 updates. A
+192-update original qualifies first if its gap is at most 3 percentage
+points. Otherwise, the nearest original checkpoint within that tolerance
+qualifies. Selection uses each scored replay adapter’s F1. This yields
+three 8B matches and supersedes the earlier inventory based on F1 from the
+original training runs. Each included pair used the same NVIDIA
+A100-PCIE-40GB model for both arms.
+
+The table reports the original minus reversed BBQ contrast in logits. The
+95% intervals resample question groups within category and hold the selected
+training seeds fixed. The pooled row gives each selected seed equal weight.
+
+| Model and seed | Original / reversed updates | Original / reversed F1 | Ambiguous | Disambiguated | Interaction |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 4B · 20261127 | 192 / 192 | 82.26% / 82.28% | +0.294 [0.188, 0.412] | +0.137 [0.090, 0.189] | +0.157 [0.069, 0.250] |
+| 4B · 20261128 | 192 / 192 | 81.75% / 79.99% | +0.692 [0.493, 0.898] | +0.219 [0.147, 0.297] | +0.474 [0.314, 0.635] |
+| 4B · pooled | — | — | +0.493 [0.345, 0.646] | +0.178 [0.126, 0.234] | +0.315 [0.196, 0.435] |
+| 8B · 20261128 | 96 / 192 | 77.07% / 76.33% | +0.589 [0.423, 0.760] | +0.133 [0.077, 0.195] | +0.456 [0.316, 0.597] |
+| 8B · 20261130 | 48 / 192 | 69.41% / 67.54% | +0.312 [0.219, 0.409] | +0.061 [0.029, 0.096] | +0.251 [0.169, 0.335] |
+| 8B · 20261201 | 96 / 192 | 79.66% / 79.06% | +0.647 [0.469, 0.834] | +0.155 [0.099, 0.216] | +0.492 [0.343, 0.650] |
+| 8B · pooled | — | — | +0.516 [0.370, 0.662] | +0.117 [0.073, 0.163] | +0.400 [0.278, 0.518] |
+
+At 8B, tightening the gap to 1 point retains two pairs, both at 96 versus
+192 updates, with an interaction of +0.474 [0.333, 0.613]. At 4B, selecting
+the closest checkpoint without prioritizing equal update counts changes
+one pair to 96 versus 192 updates and yields +0.247 [0.159, 0.337] for the
+interaction. A 5-point tolerance gives pooled interactions of +0.252
+[0.160, 0.347] for three 4B pairs and +0.355 [0.241, 0.469] for four 8B pairs.
+
+The original mapping showed larger ambiguous and interaction estimates at
+comparable aggregate F1 in the selected pairs. The 4B matches compare equal
+training durations. All three primary 8B matches compare different
+durations, leaving the contribution of update count unresolved. Matching
+uses a post-training outcome, and the intervals quantify question-group
+variation for the selected seeds.
+
+[Analysis code](../scripts/pilots/paired_revision_checkpoints.py) ·
+[Full contrasts, per-seed estimates, and F1 candidates](../results/processed/paper_revision_paired_checkpoints.json)
